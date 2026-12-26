@@ -1,0 +1,7 @@
+{
+  "resourceType": "aws_s3",
+  "provider": "aws",
+  "label": "S3",
+  "allowDnD": true,
+  "nameVariable": "bucket_name"
+}
